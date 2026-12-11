@@ -1,0 +1,7 @@
+{
+  "api_key": "",
+  "base_url": "https://api.deepseek.com",
+  "model": "deepseek-chat",
+  "batch_size": 25,
+  "workers": 2
+}

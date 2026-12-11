@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+cookie.txt
+llm_config.json
+cache/
+output/
+test_*/
